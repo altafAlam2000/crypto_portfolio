@@ -1,0 +1,33 @@
+name: crypto_portfolio
+description: A simple crypto portfolio tracker using CoinGecko API
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+  provider: ^6.0.5
+  shared_preferences: ^2.1.1
+  intl: ^0.18.0
+  get: ^4.7.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons:
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+
+# Flutter launcher icons configuration
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
